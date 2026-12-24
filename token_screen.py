@@ -8,7 +8,7 @@ import json
 import sys
 import urllib.request
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 PROFILES_URL = "https://api.dexscreener.com/token-profiles/latest/v1"
 PAIRS_URL = "https://api.dexscreener.com/latest/dex/tokens/{address}"
