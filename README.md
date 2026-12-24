@@ -19,3 +19,12 @@ python3 token_screen.py --limit 30 --out data/latest.json
 - v0.2: abnormal-token screening (stable/mainstream clones, zero liquidity,
   fake market cap)
 - v0.3: daily snapshot automation
+
+## Daily snapshot
+
+```bash
+python3 snapshot.py   # writes data/latest.json
+```
+
+A GitHub Actions workflow (`.github/workflows/daily.yml`) runs this every
+day and commits the refreshed snapshot.

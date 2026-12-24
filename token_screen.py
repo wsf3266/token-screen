@@ -6,18 +6,28 @@ Uses only public, key-free endpoints (DexScreener). No trading, no wallets.
 import argparse
 import json
 import sys
+import time
 import urllib.request
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 
 PROFILES_URL = "https://api.dexscreener.com/token-profiles/latest/v1"
 PAIRS_URL = "https://api.dexscreener.com/latest/dex/tokens/{address}"
 
 
-def fetch_json(url, timeout=20):
-    req = urllib.request.Request(url, headers={"User-Agent": "token-screen/0.1"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.load(resp)
+def fetch_json(url, timeout=20, retries=3):
+    last = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(
+                url, headers={"User-Agent": "token-screen/0.3",
+                              "Accept-Encoding": "identity"})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as exc:  # transient network / truncated body
+            last = exc
+            time.sleep(1 + attempt)
+    raise last
 
 
 def collect(limit=30):
