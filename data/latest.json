@@ -1,140 +1,87 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "total": 20,
   "passed": 16,
   "blocked": 4,
   "block_reasons": {
-    "liquidity_too_low:0": 1,
-    "liquidity_unknown": 3
+    "liquidity_unknown": 3,
+    "liquidity_too_low:355": 1
   },
   "tokens": [
     {
-      "chain": "bsc",
-      "address": "0x19Fe6ad4389eC7053fCE35D12Cd2573148b07777",
-      "symbol": "量子狗",
+      "chain": "solana",
+      "address": "Do5xP7NWkMeWifN3kFyyAyjLhBDuT1YeyP54RHxnpump",
+      "symbol": "GOGE",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "CyVAAJj1z7j8MKVMFsGRL4xsnjTp1wMoHdKXV3oKngtg",
-      "symbol": "GOLDMOG",
-      "verdict": "blocked",
-      "reasons": [
-        "liquidity_too_low:0"
-      ]
-    },
-    {
-      "chain": "solana",
-      "address": "AzLzrGurG9QYsXAuYqZUYDzHyksaPnbekWEVuKTvfVHQ",
-      "symbol": "FEMME",
+      "address": "8AvMromeCgQpXP4nR1WNmH47xEa5rtPy2YFvzyFWpump",
+      "symbol": "WRAW",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "MPfRCfwSjnd7LsRncdezJMFWAFBbdCioPERF1TaxMBP",
-      "symbol": "UNION DUES",
+      "address": "DYi6ng3Cp5coVcJBQoBRZPHWUYrvjBUCf4U3PJ1Upump",
+      "symbol": "Miguel",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "93SspvC78Lqzud1gmbpbetiGbCxKGMUarKBXsKktKqUF",
-      "symbol": "EcoGPT",
+      "address": "H8iMHUPrZJ9skHmfxB1QiKnpQqxWJa9Vu5by9rwpveAi",
+      "symbol": "EVK",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "59EDQPRZk7CUV4jwpS8QiGBxjstkjhwDZh8hQoMCpump",
-      "symbol": "PRISTINE",
-      "verdict": "blocked",
-      "reasons": [
-        "liquidity_unknown"
-      ]
+      "address": "3nPsAgkaEiGRfrvjGqvnsYLgND93a4un4NE4eQg9pump",
+      "symbol": "WWIII",
+      "verdict": "pass",
+      "reasons": []
     },
     {
       "chain": "solana",
-      "address": "2XBwY3vvdxQJnAUEgrAfDscHaVDyjNYMijdvYGf5pump",
-      "symbol": "HP",
+      "address": "HhVYxDJKzCUiy85Zrw8PoS89w5g58FxH5MtwXoc2pump",
+      "symbol": "REDDITPAD",
       "verdict": "pass",
       "reasons": []
     },
     {
-      "chain": "bsc",
-      "address": "0x1ff49d35f7a01286fb360179F9804De224827777",
-      "symbol": "Leo",
+      "chain": "solana",
+      "address": "D54sc9in6nvUVbREWqmZ97DiuZtvW4C7vDaw3sNgpump",
+      "symbol": "BAMBI",
       "verdict": "pass",
       "reasons": []
     },
     {
-      "chain": "ink",
-      "address": "0x50335bE6872B49dBeB9440f6B360A80d88c1957D",
-      "symbol": "MNTA",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "ink",
-      "address": "0xB9dfce371c7Cfa2011F75d0cC1fC624D3Dd9CE08",
-      "symbol": "FUWA",
+      "chain": "solana",
+      "address": "3N4ocu8xKpUPS7TPcfxKfpJUtzq8671nKnuSj8AWpump",
+      "symbol": "PARENT",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "bsc",
-      "address": "0x330d668Be60E7835F7E130257571B07d3D7d7777",
-      "symbol": "QLAUNCH",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "bsc",
-      "address": "0xF3591Fa1953f86e1C56BcdF45F0db13Ba4797777",
-      "symbol": "QEYPAD",
+      "address": "0xCa520000000000000000002369A2fb014f367777",
+      "symbol": "CAS20",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "FntxLNFEhCooJuowE2NDWWJreHBtpkAN56aKEaahpump",
-      "symbol": "ATLAS",
+      "address": "GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump",
+      "symbol": "BAMBI",
       "verdict": "pass",
       "reasons": []
     },
     {
       "chain": "solana",
-      "address": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
-      "symbol": "TESTNET",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "solana",
-      "address": "3r5cMYNqs4HxMC8XtuTnh6TxcCEMgiREtLF2GQ8mpump",
-      "symbol": "EARLY",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "solana",
-      "address": "GcaJTUa5tkmD1MJtBvZHNz47KNCQs2LXb4kVhxkFpump",
-      "symbol": "Rogalik",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "bsc",
-      "address": "0xe81440043716426D2c87806c1d8C5023700CffFf",
-      "symbol": "GMC",
-      "verdict": "pass",
-      "reasons": []
-    },
-    {
-      "chain": "solana",
-      "address": "4ZyzdWvStwXFLbynJVo8Yb5obwZW2MiPLVanXq4gpump",
-      "symbol": "KING",
+      "address": "Hq4cAMHfSKR4sVPB4wed39TuGxdPcoCC3jZUBZCNpump",
+      "symbol": "CALY",
       "verdict": "blocked",
       "reasons": [
         "liquidity_unknown"
@@ -142,8 +89,15 @@
     },
     {
       "chain": "solana",
-      "address": "BBuXPzBvBJ2uNoRFbsvmy5AR3vNiGZCToKbDc8Xpump",
-      "symbol": "E=MC²",
+      "address": "6K6hUwBpPt2tQSVm1oGTiN6CX2jN9hCDTttUmxnBpump",
+      "symbol": "BAMBI",
+      "verdict": "pass",
+      "reasons": []
+    },
+    {
+      "chain": "solana",
+      "address": "CM8HcX494omKc54prqD9FqB8bz9KCYbWRa8LPitvpump",
+      "symbol": "PERP",
       "verdict": "blocked",
       "reasons": [
         "liquidity_unknown"
@@ -151,8 +105,54 @@
     },
     {
       "chain": "solana",
-      "address": "DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump",
-      "symbol": "SCOUTRA",
+      "address": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+      "symbol": "HUSS",
+      "verdict": "pass",
+      "reasons": []
+    },
+    {
+      "chain": "solana",
+      "address": "heeM18rH9R8Jn4q7RqwqSU9XhPAvL56pe1ntYuvpump",
+      "symbol": "LIBRE",
+      "verdict": "pass",
+      "reasons": []
+    },
+    {
+      "chain": "solana",
+      "address": "bprcsHmcGvkJ9VUd6dDQF3yqmm3ntcLbDU33kr1pump",
+      "symbol": "War",
+      "verdict": "pass",
+      "reasons": []
+    },
+    {
+      "chain": "solana",
+      "address": "6RKRToQV9MoqsaaJVXgtFJzQ6aFMgDMGPpsFhhh7pump",
+      "symbol": "EQUA",
+      "verdict": "blocked",
+      "reasons": [
+        "liquidity_unknown"
+      ]
+    },
+    {
+      "chain": "solana",
+      "address": "2H3oWMkNTeqCKeCTf4GR9d63TaJKTpmsTpGrMyNapump",
+      "symbol": "CIGARS",
+      "verdict": "blocked",
+      "reasons": [
+        "liquidity_too_low:355"
+      ]
+    },
+    {
+      "chain": "solana",
+      "address": "tRSp66BYKG6haCvBt6wi4y8d5z7YbMUCffEpcsxpump",
+      "symbol": "MarketCat",
+      "verdict": "pass",
+      "reasons": []
+    },
+    {
+      "chain": "solana",
+      "address": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r",
+      "symbol": "NUKE",
       "verdict": "pass",
       "reasons": []
     }
